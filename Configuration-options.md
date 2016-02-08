@@ -4,9 +4,9 @@ The following table shows the list of available macros, their default value and 
 
 Macro name | Default value | Description | Macro dependencies | Library dependencies
 -----------|:--------------:|-------------|--------------------|----------------------
-`USE_NURBS`| `ON` | Enables the support to NURBS basis functions
-`MESH_REFINEMENT` | `ON` | Enables the support to the uniform mesh-refinement
-`SERIALIZATION` | `OFF` | Enables the support to the serialization
+`USE_NURBS`| `ON` | Enables the support for NURBS basis functions
+`MESH_REFINEMENT` | `ON` | Enables the support for the uniform mesh-refinement
+`SERIALIZATION` | `OFF` | Enables the support for the serialization
 `XML_IO` | `OFF` | Enables the I/O on XML ASCII files | | The [XErces-C++ library](https://xerces.apache.org/xerces-c/) must be available
 `PARAVIEW_PLUGIN` | `OFF` | Enables the compilation of the igatools->Paraview plugin | `SERIALIZATION` must be set to `ON` 
 `USE_VTK` | `OFF` | Enables some capabilities based on VTK | |  The [VTK library](http://www.vtk.org) must be available 
