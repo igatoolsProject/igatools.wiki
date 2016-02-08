@@ -79,3 +79,5 @@ cp output.txt $IGATOOLS_SOURCE/tests/base/tensor_multiplication02/expected.txt
 ```
 
 * If your test requires to read some input file (not really encourage) you should put it in your test directory, for now only xml files are allowed.
+
+* The tests in the testsuite are intended to pass if **igatools** is compiled with all options set to `ON`. If some features are disabled, the correspondent tests using those features will fail.
