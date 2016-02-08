@@ -19,3 +19,4 @@
 
 ##### Contributors
 * Nicola Cavallini
+* Rafael Vazquez
