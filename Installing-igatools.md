@@ -21,5 +21,6 @@ Additionally, **igatools** relies on some libraries that also need to be availab
 + [Trilinos](http://www.trilinos.org)
 
 Other libraries may be needed if you configure *igatools* in order to use some parts that are not active by default (more details about the configuration options can be found [[here|Configuration options]]).
+***
 
 For clarity we will assume that you will be installing igatools as a common user (as opposed to root) somewhere in your home directory. More precisely, we will use the following directory structure for the sources, build and install of the library and its related dependencies.
