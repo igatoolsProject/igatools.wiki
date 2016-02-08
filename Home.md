@@ -1,4 +1,4 @@
-# Welcome to the igatools wiki!
+## Welcome to the igatools wiki!
 
 **igatools** is an open source modernly designed general purpose [Isogeometric Analysis](https://en.wikipedia.org/wiki/Isogeometric_analysis) (IGA) software library.
 Its main purpose is to numerically solve Partial Differential Equations (PDEs) using the IGA paradigm.
@@ -17,13 +17,14 @@ Some of its features are:
 In these wiki pages you will find information concerning different aspects of the library.
 
 ***
-## Installation
+### Installation
 + [[Installing igatools|Installing igatools]]
++ [[Configuration options|Configuration options]]
 + [[Notes on compilers|Notes on compilers]]
 
 ***
 
-## Users
+### Users
 + [[Getting started|Getting Started]]
 + [[Tutorial examples|Tutorial examples]]
 + [[License and authors|License and authors]]
@@ -31,7 +32,7 @@ In these wiki pages you will find information concerning different aspects of th
 + [[Referring to igatools|Referring to igatools]]
 
 ***
-## Developers
+### Developers
 + [[Coding conventions|Coding conventions]]
 + [[Tests suite|Tests suite]]
 
