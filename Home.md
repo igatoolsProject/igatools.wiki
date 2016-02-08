@@ -27,8 +27,6 @@ In these wiki pages you will find information concerning different aspects of th
 ### Users
 + [[Getting started|Getting Started]]
 + [[Tutorial examples|Tutorial examples]]
-+ [[License and authors|License and authors]]
-+ [[How to contribute|How to contribute]]
 + [[Referring to igatools|Referring to igatools]]
 
 ***
