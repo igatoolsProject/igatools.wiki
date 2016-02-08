@@ -23,4 +23,57 @@ Additionally, **igatools** relies on some libraries that also need to be availab
 Other libraries may be needed if you configure *igatools* in order to use some parts that are not active by default (more details about the configuration options can be found [[here|Configuration options]]).
 ***
 
-For clarity we will assume that you will be installing igatools as a common user (as opposed to root) somewhere in your home directory. More precisely, we will use the following directory structure for the sources, build and install of the library and its related dependencies.
+In order to be general and flexible, in the installation process we'll use the following environment variables that you can set to point to some (existing) directories, at your choice (the only constraint is that the source directory and the build directory cannot be the same).
+
+Variable name | Description
+--------------|-------------
+`IGA_SOURCE` | Directory where the **igatools** sources are stored (i.e. the directory that is used to clone the GitHub repository)
+`IGATOOLS_WS` | The directory used as *workspace*, i.e. where the library is compiled
+`IGATOOLS_PREFIX` | The directory where the library will be installed after the compilation phase
+`TRILINOS_PREFIX` | The directory where the [Trilinos](http://www.trilinos.org) libraries are installed
+
+> In all the steps below, we assume that the shell used is [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) and the above environment variables are defined with your system paths. They are usually defined at the start-up of the shell. Moreover, for better undestanding, we set `IGA_SOURCE` to point to `~/igatools` and `IGATOOLS_WS` to point to `~/build_igatools`.
+
+
+After the directories are created and the above environment variables set, we clone the *igatools* repository into the `${IGATOOLS_SOURCE}` directory
+```bash
+~ > git clone https://github.com/igatoolsProject/igatools.git ${IGATOOLS_SOURCE}
+```
+
+After the clone process we move into the `${IGATOOLS_WS}` directory and we launch the `cmake` command in order to populate the workspace with the needed files:
+```bash
+~ > cd ${IGATOOLS_WS}
+~/build_igatools > cmake ${IGATOOLS_SOURCE} \
+   -G"Eclipse CDT4 - Unix Makefiles" \
+   -Wno-dev \
+   -DTrilinos_PREFIX=${TRILINOS_PREFIX} \
+   -DCMAKE_INSTALL_PREFIX=${IGATOOLS_PREFIX} \
+   -DCMAKE_BUILD_TYPE=Debug \
+   -DCMAKE_CXX_COMPILER=clang++
+```
+
+> At the end of a successful cmake configuration, is a good idea to export the **igatools** path to the library path. This depends on your system (Linux or Mac OS X) and shell but basically you need to add to your .bash_login or .bash_rc something like
+```bash
+  export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$IGATOOLS_PREFIX/lib
+```
+for Linux machines and
+```bash
+  export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:$IGATOOLS_PREFIX/lib
+```
+for Mac OS X.
+
+Then we launch the compilation (with a certain number of threads, depending on the machine...here we use 5) and the installation of the library, and optionally the generation of the documentation (the path for documentation main page will be `${IGATOOLS_PREFIX}/doc/index.html`)
+```bash
+~/build_igatools > make -j5 install
+~/build_igatools > make doc
+```
+
+#### Post installation
+After installing the library, the suggested starting point for a new user is the *tutorial*. 
+The tutorial consists of a set of simple example programs, each of which teaches the user some use of the library. They also suggest the user some modifications to allow him for hands-on learning. To access the tutorial start your browser and open the documentation main page `${IGATOOLS_PREFIX}/doc/index.html`.
+```bash
+~ > firefox $IGA_PREFIX/doc/html/index.html
+```
+To access the tutorial click the Tutorial link on the left.
+
+In order to do the exercises you need to modify a source file. This will require a text editor, is up to you to pick one. Be advised (in case this is your first time dealing with a C++ project) that there many convenient development environments (IDE). Some examples are [Eclipse](http://www.eclipse.org), [KDevelop](http://www.kdevelop.org), [XCode](https://developer.apple.com/xcode/), Emacs, Vim, etc.
