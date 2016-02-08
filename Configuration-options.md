@@ -2,11 +2,11 @@ Some of the **igatools** capabilities can be activated/deactivated at configurat
 
 The following table shows the list of available macros, their default value and a brief description about their meaning:
 
-Macro name | Default value | Description | Macro dependencies | Library dependencies | Notes
+Macro Name | Default value | Description | Macro dependencies | Library dependencies | Notes
 -----------|:-------------:|-------------|--------------------|----------------------| -------
 `USE_NURBS`| `ON` | Enables the support for NURBS basis functions
 `MESH_REFINEMENT` | `ON` | Enables the support for the uniform mesh-refinement
-`SERIALIZATION` | `OFF` | Enables the support for the serialization | | | If set to `ON` the library does not compile with g++ version smaller/equal than 5.3.0
+`SERIALIZATION` | `OFF` | Enables the support for the serialization | | | If set to `ON` the library does not compile with g++ version <= 5.3.0
 `XML_IO` | `OFF` | Enables the I/O on XML ASCII files | | The [XErces-C++ library](https://xerces.apache.org/xerces-c/) must be available
 `PARAVIEW_PLUGIN` | `OFF` | Enables the compilation of the igatools->Paraview plugin | `SERIALIZATION` must be set to `ON` 
 `USE_VTK` | `OFF` | Enables some capabilities based on VTK | |  The [VTK library](http://www.vtk.org) must be available 
