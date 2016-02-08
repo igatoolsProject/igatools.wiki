@@ -6,15 +6,15 @@ Currently, to install **igatools** you need to compile it from its sources. Belo
 In order to get the source code, you can download from the GitHub *Download ZIP* button or you can use [[git|https://git-scm.com/]] to download the library from the GitHub repository. 
 
 To configure and compile the sources you need to have the following programs available in your system:
-+ [CMake](http://www.cmake.org)
-+ a **modern** C++14 compiler (some notes about the compilers can be found [[here|Notes on compilers]]).
++ [CMake](http://www.cmake.org);
++ a **modern** C++14 compiler (we suggest [clang](http://clang.llvm.org/);
 + a python interpreter (from our experience, this was usually pre-installed in all Linux/Mac OS X machine we have tested). 
 
 In order to generate the documentation from the code (optional), you need to have the following programs 
 + [Doxygen](http://www.doxygen.org)
 + [Graphviz](http://www.graphviz.org)
 
-If you are a Linux user we assume you know how to install the appropriate packages for your distribution. As we have experienced more difficulties making it work on Mac OS, we provide some additional instruction in this case
+If you are a Linux user we assume you know how to install the appropriate packages for your distribution.
 
 Additionally, **igatools** relies on some libraries that also need to be available in your system:
 + [Boost](http://www.boost.org)
