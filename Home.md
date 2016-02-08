@@ -1,8 +1,18 @@
 # Welcome to the igatools wiki!
 
-**igatools** is an open source, modernly designed C++14 general purpose IsoGeometric Analysis (IGA) software library.
+**igatools** is an open source modernly designed general purpose [Isogeometric Analysis](https://en.wikipedia.org/wiki/Isogeometric_analysis) (IGA) software library.
+Its main purpose is to numerically solve Partial Differential Equations (PDEs) using the IGA paradigm.
 
-**igatools** is in development stage, it is work in progress
+The library is implemented in C++14, its design is object oriented with extensive use of [generic programming techniques](https://en.wikipedia.org/wiki/Generic_programming) (a.k.a. *templates metaprogramming*).
+
+Some of its features are:
++ Dimension independent code through the use of templates
++ Computational efficiency
++ Extensive and automatic test suite
++ [Defensive programming](https://en.wikipedia.org/wiki/Defensive_programming)
++ Extensive documentation
+
+**igatools** is under continuous and active development.
 
 In these wiki pages you will find information concerning different aspects of the library.
 
@@ -26,11 +36,3 @@ In these wiki pages you will find information concerning different aspects of th
 + [[Tests suite|Tests suite]]
 
 ***
-
-> test
-
-# aaa
-
-## bbb
-
-### ccc
