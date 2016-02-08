@@ -13,4 +13,5 @@
   * [[Coding conventions|Coding conventions]]
   * [[Tests suite|Tests suite]]
 * [[License|License]]
+* [[Contribution|Contribution]]
 
