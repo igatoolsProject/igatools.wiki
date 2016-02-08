@@ -11,6 +11,8 @@ We use [astyle](http://astyle.sourceforge.net/) to enforce some of the style gui
 
 We also follow most of the [​Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) with a few exceptions. Not because we like all the conventions but because there is python script (cpplint.py) that detects violation automatically. For sake of self consistency we rewrite below what we consider the most important ones.
 
+***
+
 #### Style guides
 
 ##### Function Parameter Ordering
@@ -65,3 +67,32 @@ Gird<3> grid_;
 
 * .h and .cpp and .inst.py
 * the name of the file must be the name of the class that the file containts, in lower case and with underscore to separate words (e.g. `physical_basis.h`)
+
+***
+
+#### Style tools
+
+##### ​astyle
+
+[Artistic Style](http://astyle.sourceforge.net/) is a source code indenter, formatter, and beautifier. For the **igatools** code you need to use a version >= 2.03. The style file can be found in the `$IGATOOLS_SOURCE/utils` directory of the sources.
+
+In order to use `astyle` with the coding style chosen for the **igatools** libray, a git's pre-commit hook should be used from any client that is pushing some commits.
+
+Unfortunately, the git clone command cannot setup the client-side hooks, so it must be done by hand by any **igatools** developer on their machine.
+
+For this purpose we provide the proper hook script containing the command necessary to run astyle and apply the style configuration we adopt in **igatools**.
+
+In order to use this pre-commit hook you should perform the following tasks:
+
+Make sure you have a working version of the astyle program
+manually link the file `$IGATOOLS_SOURCES/utils/pre-commit.astyle` to `$IGATOOLS_SOURCES/.git/hooks/pre-commit`
+For the lazy, here the code to perform the previous action with Linux or Mac OS X
+```bash
+~ > ln -s $IGATOOLS_SOURCE/utils/pre-commit.astyle $IGATOOLS_SOURCE/.git/hooks/pre-commit
+```
+use git as usual.
+Note: the hook works in a way such that astyle runs using the files staged for the commit. If one or more files are changed by astyle, then you should run git commit a second time without any change in the files between the first and second commit. You can always check which file is modified by astyle (and then if you need to run git commit a second time) with the command git status.
+
+###### cpplint
+
+How to run cpplint.py?
