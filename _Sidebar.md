@@ -1,3 +1,5 @@
 * [[Home|Home]]
+* [[Installation|Home#Installation]
  * [[Installing igatools|Installing igatools]]
  * [[Configuration options|Configuration options]]
+ * [[Notes on compilers|Notes on compilers]]
