@@ -3,7 +3,7 @@ Some of the **igatools** capabilities can be activated/deactivated at configurat
 The following table shows the list of available macros, their default value and a brief description about their meaning:
 
 Macro name | Default value | Description | Macro dependencies | Library dependencies
------------|---------------|-------------|--------------------|----------------------
+-----------|:--------------:|-------------|--------------------|----------------------
 `USE_NURBS`| `ON` | Enables the support to NURBS basis functions
 `MESH_REFINEMENT` | `ON` | Enables the support to the uniform mesh-refinement
 `SERIALIZATION` | `OFF` | Enables the support to the serialization
