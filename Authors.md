@@ -3,13 +3,19 @@
 * the *developers* have provided substantial and continuous contribution to the library and hold a global overview of the library;
 * the *contributors* have provided important patches over the years.
 
+*** 
+
 ##### Leading developers
 * Massimiliano Martinelli
 * Sebastian Pauletti
 * Pablo Antolin
 
+*** 
+
 ##### Developers
 * Federico Marini
+
+*** 
 
 ##### Contributors
 * Nicola Cavallini
