@@ -1,0 +1,3 @@
+As a contributor to this project, you agree that any of your contributions be licensed under the same terms and conditions as the [[license|License]] of the **igatools** project granted to you.
+
+The **igatools** project does not require copyright assignments for contributions. This means that the copyright for code contributions in the **igatools** project is held by its respective contributors who have each agreed to release their contributed code under the terms of the [GPL v3](http://www.gnu.org/licenses/gpl-3.0.en.html) or later.
