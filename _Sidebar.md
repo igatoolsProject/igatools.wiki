@@ -6,8 +6,6 @@
 * [[Users|Home#users]]
   * [[Getting started|Getting Started]]
   * [[Tutorial examples|Tutorial examples]]
-  * [[License and authors|License and authors]]
-  * [[How to contribute|How to contribute]]
   * [[Referring to igatools|Referring to igatools]]
 * [[Developers|Home#developers]]
   * [[Coding conventions|Coding conventions]]
