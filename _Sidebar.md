@@ -1,4 +1,4 @@
-* [[Home|Home]]
+* [[Home|igatools]]
 * [[Installation|Home#installation]]
   * [[Installing igatools|Installing igatools]]
   * [[Configuration options|Configuration options]]
