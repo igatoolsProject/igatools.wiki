@@ -85,7 +85,7 @@ For this purpose we provide the proper hook script containing the command necess
 In order to use this pre-commit hook you should perform the following tasks:
 
 Make sure you have a working version of the astyle program
-manually link the file `$IGATOOLS_SOURCES/utils/pre-commit.astyle` to `$IGATOOLS_SOURCES/.git/hooks/pre-commit`
+manually link the file `$IGATOOLS_SOURCE/utils/pre-commit.astyle` to `$IGATOOLS_SOURCE/.git/hooks/pre-commit`
 For the lazy, here the code to perform the previous action with Linux or Mac OS X
 ```bash
 ~ > ln -s $IGATOOLS_SOURCE/utils/pre-commit.astyle $IGATOOLS_SOURCE/.git/hooks/pre-commit
