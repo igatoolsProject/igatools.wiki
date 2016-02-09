@@ -4,6 +4,9 @@ Currently, to install **igatools** you need to compile it from its sources. Belo
 
 
 In order to get the source code, you can download from the GitHub *Download ZIP* button or you can use [[git|https://git-scm.com/]] to download the library from the GitHub repository. 
+***
+
+#### Prerequisites pre-installation
 
 To configure and compile the sources you need to have the following programs available in your system:
 + [CMake](http://www.cmake.org);
@@ -22,6 +25,8 @@ Additionally, **igatools** relies on some libraries that also need to be availab
 
 Other libraries may be needed if you configure *igatools* in order to use some parts that are not active by default (more details about the configuration options can be found [[here|Configuration options]]).
 ***
+
+#### The installation process
 
 In order to be general and flexible, in the installation process we'll use the following environment variables that you can set to point to some (existing) directories, at your choice (the only constraint is that the source directory and the build directory cannot be the same).
 
@@ -67,8 +72,9 @@ Then we launch the compilation (with a certain number of threads, depending on t
 ~/build_igatools > make -j5 install
 ~/build_igatools > make doc
 ```
+***
 
-#### Post installation
+#### Post-installation
 After installing the library, the suggested starting point for a new user is the *tutorial*. 
 The tutorial consists of a set of simple example programs, each of which teaches the user some use of the library. They also suggest the user some modifications to allow him for hands-on learning. To access the tutorial start your browser and open the documentation main page `${IGATOOLS_PREFIX}/doc/index.html`.
 ```bash
