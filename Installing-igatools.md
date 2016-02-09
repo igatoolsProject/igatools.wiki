@@ -10,7 +10,7 @@ In order to get the source code, you can download from the GitHub *Download ZIP*
 
 To configure and compile the sources you need to have the following programs available in your system:
 + [CMake](http://www.cmake.org);
-+ a **modern** C++14 compiler (we suggest [clang](http://clang.llvm.org/));
++ a **modern** C++14 compiler (some notes about the compiler choice can be found [[here|notes-on-compilers]]);
 + a python interpreter (from our experience, this was usually pre-installed in all Linux/Mac OS X machine we have tested). 
 
 In order to generate the documentation from the code (optional), you need to have the following programs 
