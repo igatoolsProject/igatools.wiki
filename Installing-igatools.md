@@ -47,13 +47,10 @@ After the directories are created and the above environment variables set, we cl
 
 After the clone process we move into the `${IGATOOLS_WS}` directory and we launch the `cmake` command in order to populate the workspace with the needed files:
 ```bash
-~ > cd ${IGATOOLS_WS}
-~/build_igatools > cmake ${IGATOOLS_SOURCE} \
-   -G"Eclipse CDT4 - Unix Makefiles" \
-   -Wno-dev \
+cd ${IGATOOLS_WS}
+cmake ${IGATOOLS_SOURCE} \
    -DTrilinos_PREFIX=${TRILINOS_PREFIX} \
    -DCMAKE_INSTALL_PREFIX=${IGATOOLS_PREFIX} \
-   -DCMAKE_BUILD_TYPE=Debug \
    -DCMAKE_CXX_COMPILER=clang++
 ```
 
@@ -69,8 +66,8 @@ for Mac OS X.
 
 Then we launch the compilation (with a certain number of threads, depending on the machine...here we use 5) and the installation of the library, and optionally the generation of the documentation (the path for documentation main page will be `${IGATOOLS_PREFIX}/doc/index.html`)
 ```bash
-~/build_igatools > make -j5 install
-~/build_igatools > make doc
+ make -j5 install
+ make doc
 ```
 ***
 
@@ -78,7 +75,7 @@ Then we launch the compilation (with a certain number of threads, depending on t
 After installing the library, the suggested starting point for a new user is the *tutorial*. 
 The tutorial consists of a set of simple example programs, each of which teaches the user some use of the library. They also suggest the user some modifications to allow him for hands-on learning. To access the tutorial start your browser and open the documentation main page `${IGATOOLS_PREFIX}/doc/index.html`.
 ```bash
-~ > firefox $IGA_PREFIX/doc/html/index.html
+firefox $IGA_PREFIX/doc/html/index.html
 ```
 To access the tutorial click the Tutorial link on the left.
 
