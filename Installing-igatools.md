@@ -34,7 +34,7 @@ Variable name | Description
 --------------|-------------
 `IGA_SOURCE` | Directory where the **igatools** sources are stored (i.e. the directory that is used to clone the GitHub repository)
 `IGATOOLS_WS` | The directory used as *workspace*, i.e. where the library is compiled
-`IGATOOLS_PREFIX` | The directory where the library will be installed after the compilation phase
+`IGATOOLS_PREFIX` | The directory where the library will be installed after the build phase
 `TRILINOS_PREFIX` | The directory where the [Trilinos](http://www.trilinos.org) libraries are installed
 
 > In all the steps below, we assume that the shell used is [Bash](https://en.wikipedia.org/wiki/Bash_(Unix_shell)) and the above environment variables are defined with your system paths. They are usually defined at the start-up of the shell. Moreover, for better undestanding, we set `IGA_SOURCE` to point to `~/igatools` and `IGATOOLS_WS` to point to `~/build_igatools`.
