@@ -78,7 +78,7 @@ Then we launch the compilation (with a certain number of threads, depending on t
 
 After the installation we suggest to check if everything is ok running the tests that come with the library. In order to do so, you should move into the test directory and run the ```ctest -jN``` command (where N is the number of threads tou want to use to run the tests)
 ```bash
- ~$ cd $IGATOOLS_WS\tests
+ ~$ cd $IGATOOLS_WS/tests
  ~$ ctest -j5
 ```
 
