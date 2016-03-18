@@ -89,7 +89,7 @@ After the installation we suggest to check if everything is ok running the tests
 After installing the library and running the tests, the suggested starting point for a new user is the *tutorial*. 
 The tutorial consists of a set of simple example programs, each of which teaches the user some use of the library. They also suggest the user some modifications to allow him for hands-on learning. To access the tutorial start your browser and open the documentation main page `${IGATOOLS_PREFIX}/doc/index.html`.
 ```bash
-firefox $IGA_PREFIX/doc/html/index.html
+ ~$ firefox $IGA_PREFIX/doc/html/index.html
 ```
 To access the tutorial click the Tutorial link on the left.
 
