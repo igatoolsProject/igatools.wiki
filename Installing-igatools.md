@@ -42,7 +42,7 @@ Variable name | Description
 
 After the directories are created and the above environment variables set, we clone the *igatools* repository into the `${IGATOOLS_SOURCE}` directory
 ```bash
-~ > git clone https://github.com/igatoolsProject/igatools.git ${IGATOOLS_SOURCE}
+~$ git clone https://github.com/igatoolsProject/igatools.git ${IGATOOLS_SOURCE}
 ```
 
 After the clone process we move into the `${IGATOOLS_WS}` directory and we launch the `cmake` command in order to populate the workspace with the needed files:
@@ -66,12 +66,26 @@ for Mac OS X.
 
 Then we launch the compilation (with a certain number of threads, depending on the machine...here we use 5) and the installation of the library, and optionally the generation of the documentation (the path for documentation main page will be `${IGATOOLS_PREFIX}/doc/index.html`)
 ```bash
- make -j5 install
- make doc
+ ~$ make -j5 install
+ ~$ make doc
 ```
+
+After the installation we suggest to check if everything is ok running the tests that come with the library. In order to do so, you should move into the test directory and run the ```ctest -jN``` command (where N is the number of threads tou want to use to run the tests)
+```bash
+ ~$ cd $IGATOOLS_WS\tests
+ ~$ ctest -j5
+```
+
+> Please note that the success of the tests depends on which set of [[configuration options|Configuration options]] have been used to compile igatools. In order to have most of the tests passing, we suggest to activate `USE_NURBS`, `MESH_REFINEMENT`, `SERIALIZATION`, `XML_IO`.
+
+> The tests named with the suffix `-bug` are not passing (usually they refers to some old version of the library and are under revision).
+
 ***
 
+
+
 #### Post-installation
+
 After installing the library, the suggested starting point for a new user is the *tutorial*. 
 The tutorial consists of a set of simple example programs, each of which teaches the user some use of the library. They also suggest the user some modifications to allow him for hands-on learning. To access the tutorial start your browser and open the documentation main page `${IGATOOLS_PREFIX}/doc/index.html`.
 ```bash
