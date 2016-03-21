@@ -4,17 +4,18 @@ The following table shows the list of available macros, their default value and 
 
 Macro Name | Default value | Description | Macro dependencies | Library dependencies | Notes
 -----------|:-------------:|-------------|--------------------|----------------------| -------
-`USE_NURBS`| `ON` | Enables the support for NURBS basis functions
-`MESH_REFINEMENT` | `ON` | Enables the support for the uniform mesh-refinement
-`SERIALIZATION` | `OFF` | Enables the support for the serialization | | | If set to `ON` the library does not compile with g++ version <= 5.3.0
-`XML_IO` | `OFF` | Enables the I/O on XML ASCII files | | The [XErces-C++ library](https://xerces.apache.org/xerces-c/) must be available
-`PARAVIEW_PLUGIN` | `OFF` | Enables the compilation of the igatools->Paraview plugin | `SERIALIZATION` must be set to `ON` 
+`IGATOOLS_USES_TRILINOS`| `ON` | Activate the functionalities that uses the Trilinos library | | The following Trilinos packages must be available: [Epetra](https://trilinos.org/packages/epetra), [Amesos](https://trilinos.org/packages/amesos), [Belos](https://trilinos.org/packages/belos), [AztecOO](https://trilinos.org/packages/aztecoo).
+`IGATOOLS_WITH_MESH_REFINEMENT` | `ON` | Enables the support for the uniform mesh-refinement | `IGATOOLS_USES_TRILINOS` must be set to `ON` 
+`IGATOOLS_WITH_NURBS`| `ON` | Enables the support for NURBS basis functions 
+`IGATOOLS_WITH_SERIALIZATION` | `OFF` | Enables the support for the serialization | | | If set to `ON` the library does not compile with g++ version <= 5.3.0
+`IGATOOLS_WITH_XML_IO` | `OFF` | Enables the I/O on XML ASCII files | | The [XErces-C++ library](https://xerces.apache.org/xerces-c/) must be available
+`IGATOOLS_WITH_PARAVIEW_PLUGIN` | `OFF` | Enables the compilation of the igatools->Paraview plugin | `IGATOOLS_WITH_SERIALIZATION` must be set to `ON` 
 `USE_VTK` | `OFF` | Enables some capabilities based on VTK | |  The [VTK library](http://www.vtk.org) must be available 
 `USE_CGAL` | `OFF` | Enables some capabilities based on CGAL | |  The [CGAL library](http://www.cgal.org) must be available 
 
 
 For example, if we want to disable the support of the NURBS basis (enabled by default), we need to add the following string to the cmake command:
-`-DUSE_NURBS=OFF`
+`-DIGATOOLS_WITH_NURBS=OFF`
 
 
 #### About error checks, performance and debugging (a. k. a. ''compilation modes'')
